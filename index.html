@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Твоё образование</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Inter",sans-serif;}
+        body{background:#fff;color:#333;}
+        .container{width:1200px;max-width:90%;margin:auto;}
+        header{padding:20px 0;background:#fff;}
+        .header-container{display:flex;justify-content:space-between;align-items:center;}
+        nav a{margin:0 15px;font-weight:500;color:#000;text-decoration:none;}
+        .btn-small{padding:8px 18px;border:1px solid #3d52ff;background:none;border-radius:8px;cursor:pointer;}
+        .hero{padding:60px 0;}
+        .hero-container{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;}
+        .hero-text h1{font-size:48px;font-weight:700;margin-bottom:20px;}
+        .hero-text span{color:#FF7426;}
+        .hero-text p{margin-bottom:25px;font-size:18px;}
+        .btn-primary{padding:14px 30px;background:#FF7426;color:#fff;border:none;border-radius:10px;cursor:pointer;}
+        .hero-img img{max-width:500px;width:100%;}
+        .blue-block{background:#3d52ff;color:#fff;padding:40px 0;text-align:center;}
+        .section-title{text-align:center;margin-bottom:30px;font-size:32px;font-weight:700;}
+        .course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;}
+        .course-card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 4px 20px #0001;text-align:center;}
+        .course-card img{width:100px;margin-bottom:15px;}
+        .btn-outline{padding:10px 20px;border:1px solid #FF7426;background:none;border-radius:8px;cursor:pointer;}
+        .access{padding:70px 0;background:#fff8ef;}
+        .access-container{display:flex;align-items:center;gap:40px;flex-wrap:wrap;}
+        .access-img img{max-width:450px;width:100%;}
+        .team{padding:70px 0;}
+        .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;}
+        .team-card{text-align:center;background:#fff;padding:20px;border-radius:12px;box-shadow:0 4px 20px #0001;}
+        .team-card img{width:100%;border-radius:12px;}
+        .subscribe{background:#3d52ff;color:#fff;padding:60px 0;text-align:center;}
+        .sub-form{margin-top:20px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;}
+        .sub-form input{padding:14px;border-radius:8px;border:none;width:300px;}
+        footer{padding:50px 0;background:#f4f4f4;}
+        .footer-container{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;}
+
+        @media(max-width:992px){
+            .course-grid{grid-template-columns:repeat(2,1fr);}    
+            .team-grid{grid-template-columns:repeat(2,1fr);}    
+        }
+        @media(max-width:768px){
+            .hero-text h1{font-size:34px;}
+            .hero-container{flex-direction:column;text-align:center;}
+            nav{display:none;}
+            .course-grid{grid-template-columns:1fr;}
+            .team-grid{grid-template-columns:1fr;}
+            .footer-container{grid-template-columns:1fr 1fr;}
+        }
+        @media(max-width:480px){
+            .footer-container{grid-template-columns:1fr;}
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-container">
+        <div class="logo">
+            <h1>Твоё образование</h1>
+            <p>Дополнительное образование и курсы онлайн</p>
+        </div>
+        <nav>
+            <a href="#">Главная</a>
+            <a href="#">Курсы</a>
+            <a href="#">Генераторы</a>
+            <a href="#">Контакты</a>
+        </nav>
+        <button class="btn-small">Вход</button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-container">
+        <div class="hero-text">
+            <h1>Обучающие <span>курсы</span> и<br>генераторы <span>задач</span></h1>
+            <p>Современная образовательная платформа с уникальными материалами.</p>
+            <button class="btn-primary">Начать обучение</button>
+        </div>
+        <div class="hero-img"><img src="1.png"></div>
+    </div>
+</section>
+
+<section class="blue-block">
+    <div class="container">
+        <h2>Обучение в удобном формате</h2>
+        <p>Доступ 24/7, материалы, тесты, проверки</p>
+    </div>
+</section>
+
+<section class="courses">
+    <div class="container">
+        <h2 class="section-title">Актуальные курсы</h2>
+        <div class="course-grid">
+            <div class="course-card">
+                <img src="l1.png">
+                <h3>Курсы</h3>
+                <p>Материалы для самообразования, аттестации.</p>
+                <button class="btn-outline">Подробнее</button>
+            </div>
+            <div class="course-card">
+                <img src="l2.png">
+                <h3>Генераторы</h3>
+                <p>Индивидуальные задания и тесты.</p>
+                <button class="btn-outline">Подробнее</button>
+            </div>
+            <div class="course-card">
+                <img src="l3.png">
+                <h3>Сертификат</h3>
+                <p>Документы государственного образца.</p>
+                <button class="btn-outline">Подробнее</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="access">
+    <div class="container access-container">
+        <div class="access-img"><img src="5.png"></div>
+        <div class="access-text">
+            <h2>Быстрый доступ</h2>
+            <ul>
+                <li>Онлайн‑курсы</li>
+                <li>Генераторы задач</li>
+                <li>Библиотека материалов</li>
+                <li>Методические разработки</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="team">
+    <div class="container">
+        <h2 class="section-title">Наша команда</h2>
+        <div class="team-grid">
+            <div class="team-card"><img src="2.png"><h3>Мамедов Сергей</h3><p>Руководитель проекта</p><button class="btn-primary">Записаться</button></div>
+            <div class="team-card"><img src="3.png"><h3>Tracy Wright</h3><p>Старший преподаватель</p><button class="btn-primary">Записаться</button></div>
+            <div class="team-card"><img src="4.png"><h3>Cynthia Nelson</h3><p>Педагог-психолог</p><button class="btn-primary">Записаться</button></div>
+        </div>
+    </div>
+</section>
+
+<section class="subscribe">
+    <div class="container">
+        <h2>Подписка на рассылку</h2>
+        <p>Только полезные материалы, без спама</p>
+        <div class="sub-form">
+            <input type="email" placeholder="Email адрес">
+            <button class="btn-primary">Отправить</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-container">
+        <div>
+            <h3>Твоё образование</h3>
+            <p>Платформа для современного обучения</p>
+        </div>
+        <div>
+            <h4>О проекте</h4>
+            <a href="#">Вакансии</a>
+            <a href="#">Отзывы</a>
+            <a href="#">Контакты</a>
+        </div>
+        <div>
+            <h4>Курсы</h4>
+            <a href="#">Физика</a>
+            <a href="#">Анализ</a>
+            <a href="#">Механика</a>
+        </div>
+        <div>
+            <h4>Контакты</h4>
+            <p>+7 900 000 000</p>
+            <p>info@eduplus.ru</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
+
+<style>
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #1a1a1a;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  padding: 20px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.logo h1 span {
+  color: #ff7a00;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  font-size: 16px;
+  font-weight: 500;
+  color: #222;
+}
+
+.header-btn a {
+  background: #ff7a00;
+  padding: 12px 26px;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+/* HERO SECTION */
+.hero {
+  width: 90%;
+  max-width: 1300px;
+  margin: 70px auto;
+}
+
+.hero-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.hero-left {
+  flex: 1;
+  max-width: 520px;
+}
+
+.hero-left h1 {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #111;
+}
+
+.hero-left h1 span {
+  color: #ff7a00;
+}
+
+.hero-left p {
+  margin: 20px 0;
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.hero-btns {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.btn-orange {
+  background: #ff7a00;
+  padding: 14px 30px;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.btn-border {
+  border: 2px solid #ff7a00;
+  padding: 14px 30px;
+  color: #ff7a00;
+  border-radius: 6px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-right img {
+  width: 460px;
+  border-radius: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .hero-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-left, .hero-right {
+    max-width: 100%;
+  }
+  .hero-left h1 {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .hero-left h1 {
+    font-size: 36px;
+  }
+  .hero-right img {
+    width: 330px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-btn a {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+  .hero-left h1 {
+    font-size: 30px;
+  }
+  .hero-left p {
+    font-size: 16px;
+  }
+  .hero-right img {
+    width: 280px;
+  }
+}
+</style>
